@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.demo.controller.DetalleController" spacing="16">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24"/>
+    </padding>
+
+    <VBox spacing="8">
+        <Label fx:id="nombreLabel" id="nombreDetalle" styleClass="titulo" wrapText="true"/>
+        <HBox fx:id="insigniaBox"/>
+    </VBox>
+
+    <FlowPane hgap="8" vgap="8">
+        <Button fx:id="renovarButton" id="renovarButton" text="Renovar 1 mes" styleClass="primario" onAction="#renovar"/>
+        <Button id="editarButton" text="Editar" onAction="#editar"/>
+        <Button fx:id="congelarButton" id="congelarButton" text="Congelar" onAction="#congelarOReactivar"/>
+    </FlowPane>
+
+    <Separator/>
+
+    <GridPane hgap="16" vgap="12">
+        <columnConstraints>
+            <ColumnConstraints minWidth="130" prefWidth="130"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+        <Label text="Cuota" styleClass="dato-nombre" GridPane.rowIndex="0"/>
+        <Label fx:id="cuotaLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Vencimiento" styleClass="dato-nombre" GridPane.rowIndex="1"/>
+        <Label fx:id="venceLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="Clases" styleClass="dato-nombre" GridPane.rowIndex="2"/>
+        <Label fx:id="clasesLabel" wrapText="true" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Label text="Nacimiento" styleClass="dato-nombre" GridPane.rowIndex="3"/>
+        <Label fx:id="nacimientoLabel" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+        <Label text="Sexo" styleClass="dato-nombre" GridPane.rowIndex="4"/>
+        <Label fx:id="sexoLabel" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        <Label text="Provincia" styleClass="dato-nombre" GridPane.rowIndex="5"/>
+        <Label fx:id="provinciaLabel" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+        <Label text="IBAN" styleClass="dato-nombre" GridPane.rowIndex="6"/>
+        <Label fx:id="ibanLabel" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+    <HBox alignment="CENTER_RIGHT">
+        <Button fx:id="bajaButton" id="bajaButton" text="Dar de baja" styleClass="peligro" onAction="#darDeBaja"/>
+    </HBox>
+</VBox>

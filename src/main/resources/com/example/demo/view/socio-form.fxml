@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.demo.controller.SocioFormController">
+    <Label fx:id="tituloLabel" id="tituloFormulario" styleClass="titulo">
+        <VBox.margin>
+            <Insets top="24" right="24" bottom="12" left="24"/>
+        </VBox.margin>
+    </Label>
+
+    <ScrollPane fx:id="scroll" fitToWidth="true" hbarPolicy="NEVER" styleClass="scroll-formulario" VBox.vgrow="ALWAYS">
+        <VBox fx:id="contenido" spacing="16">
+            <padding>
+                <Insets top="4" right="24" bottom="16" left="24"/>
+            </padding>
+
+            <VBox styleClass="campo">
+                <Label text="Nombre" styleClass="campo-nombre"/>
+                <TextField fx:id="nombreField" id="nombreField" accessibleText="Nombre"/>
+                <Label fx:id="nombreError" id="nombreError" styleClass="campo-error" wrapText="true"/>
+            </VBox>
+
+            <HBox spacing="12">
+                <VBox styleClass="campo" HBox.hgrow="ALWAYS">
+                    <Label text="Primer apellido" styleClass="campo-nombre"/>
+                    <TextField fx:id="apellido1Field" id="apellido1Field" accessibleText="Primer apellido"/>
+                    <Label fx:id="apellido1Error" styleClass="campo-error" wrapText="true"/>
+                </VBox>
+                <VBox styleClass="campo" HBox.hgrow="ALWAYS">
+                    <Label text="Segundo apellido (opcional)" styleClass="campo-nombre"/>
+                    <TextField fx:id="apellido2Field" accessibleText="Segundo apellido, opcional"/>
+                </VBox>
+            </HBox>
+
+            <VBox styleClass="campo">
+                <Label text="Fecha de nacimiento" styleClass="campo-nombre"/>
+                <HBox spacing="12" alignment="CENTER_LEFT">
+                    <TextField fx:id="nacimientoField" id="nacimientoField" promptText="dd/mm/aaaa" prefColumnCount="10"
+                               accessibleText="Fecha de nacimiento, día, mes y año"/>
+                    <Label fx:id="nacimientoAyuda" id="nacimientoAyuda" styleClass="texto-suave" visible="false"/>
+                </HBox>
+                <Label fx:id="nacimientoError" id="nacimientoError" styleClass="campo-error" wrapText="true"/>
+            </VBox>
+
+            <VBox styleClass="campo">
+                <Label text="Sexo (opcional)" styleClass="campo-nombre"/>
+                <HBox fx:id="sexoBox" spacing="16"/>
+            </VBox>
+
+            <VBox styleClass="campo">
+                <Label text="Provincia" styleClass="campo-nombre"/>
+                <ComboBox fx:id="provinciaCombo" id="provinciaCombo" promptText="Elige o escribe para buscar" prefWidth="260"
+                          accessibleText="Provincia"/>
+                <Label fx:id="provinciaError" styleClass="campo-error" wrapText="true"/>
+            </VBox>
+
+            <VBox styleClass="campo">
+                <Label text="Tipo de cuota" styleClass="campo-nombre"/>
+                <FlowPane fx:id="cuotaPane" id="cuotaPane" hgap="8" vgap="8"/>
+                <Label fx:id="cuotaError" id="cuotaError" styleClass="campo-error" wrapText="true"/>
+            </VBox>
+
+            <VBox styleClass="campo">
+                <Label text="Clases (opcional, puedes elegir varias)" styleClass="campo-nombre"/>
+                <FlowPane fx:id="clasesPane" hgap="6" vgap="6"/>
+            </VBox>
+
+            <VBox styleClass="campo">
+                <Label text="IBAN" styleClass="campo-nombre"/>
+                <TextField fx:id="ibanField" id="ibanField" promptText="ES00 0000 0000 0000 0000 0000" accessibleText="IBAN"/>
+                <Label fx:id="ibanError" id="ibanError" styleClass="campo-error" wrapText="true"/>
+            </VBox>
+        </VBox>
+    </ScrollPane>
+
+    <HBox spacing="8" styleClass="pie-formulario">
+        <Button fx:id="guardarButton" id="guardarButton" styleClass="primario" defaultButton="true" onAction="#guardar"/>
+        <Button id="cancelarButton" text="Cancelar" cancelButton="true" onAction="#cancelar"/>
+    </HBox>
+</VBox>
