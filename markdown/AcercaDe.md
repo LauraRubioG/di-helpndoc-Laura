@@ -1,6 +1,6 @@
 # Acerca de
 
-**GymFit Manager** — Versión 1.0
+GymFit Manager — Versión 1.0
 
 * **Aplicación:** Gestión de socios para gimnasios y centros deportivos.
 * **Autora:** Laura Rubio Gallardo

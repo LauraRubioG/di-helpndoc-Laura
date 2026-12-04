@@ -1,6 +1,6 @@
 # Requisitos e instalación
 
-Antes de arrancar **GymFit Manager**, comprueba que tu ordenador cumple con esto:
+Antes de arrancar GymFit Manager (version 1.0), comprueba que tu ordenador cumple con esto:
 
 **Lo que necesitas:**
 

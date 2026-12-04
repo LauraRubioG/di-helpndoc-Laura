@@ -10,7 +10,7 @@
 
 &nbsp;
 
-**¿Qué hago si quiero apuntar a un socio nuevo pero tengo otro seleccionado en pantalla?** Pulsa el botón **Limpiar** abajo del formulario. Así se desmarca el socio que tenías abierto y se vacían todos los campos para empezar de cero sin machacar sus datos.
+**¿Qué hago si quiero apuntar a un socio nuevo pero tengo otro seleccionado en pantalla?** Pulsa el botón [**Limpiar**](<AltaSocios.md>) abajo del formulario. Así se desmarca el socio que tenías abierto y se vacían todos los campos para empezar de cero sin machacar sus datos.
 
 **¿Puedo registrar a dos socios con el mismo DNI?** No. El DNI es único para cada persona. Si intentas guardar un DNI que ya está registrado o que no tiene un formato válido, el programa te avisará y no te dejará guardarlo.
 
