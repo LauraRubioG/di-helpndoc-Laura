@@ -11,7 +11,7 @@
 | Ayuda web (GitHub Pages) | https://laurarubiog.github.io/di-helpndoc-Laura/ |
 | Manual en PDF | [entrega/manual.pdf](entrega/manual.pdf) |
 | Manual en Markdown | [markdown/](markdown/) |
-| Proyecto HelpNDoc | [ayuda/Manual de GymFit Manager.hnd](ayuda/Manual de GymFit Manager.hnd) |
+| Proyecto HelpNDoc | [ayuda/Manual de GymFit Manager.hnd](ayuda/Manual%20de%20GymFit%20Manager.hnd) |
 
 ## Mi aplicación
 
