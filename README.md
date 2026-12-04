@@ -2,17 +2,16 @@
 
 **Alumno/a:** Laura Rubio Gallardo  
 **Usuario de GitHub:** LauraRubioG  
-**Módulo:** Desarrollo de Interfaces · 2.º DAM  
-**Palabra del día:** *(pendiente de indicar en clase)*
+**Módulo:** Desarrollo de Interfaces · 2.º DAM
 
 ## Enlaces de la entrega
 
 | Entregable | Enlace |
 |---|---|
-| Ayuda web (GitHub Pages) | https://laurarubiog.github.io/di-helpndoc-LauraRubioG/ |
+| Ayuda web (GitHub Pages) | https://laurarubiog.github.io/di-helpndoc-Laura/ |
 | Manual en PDF | [entrega/manual.pdf](entrega/manual.pdf) |
 | Manual en Markdown | [markdown/](markdown/) |
-| Proyecto HelpNDoc | [ayuda/Ayuda_LauraRubioG.hnd](ayuda/Ayuda_LauraRubioG.hnd) |
+| Proyecto HelpNDoc | [ayuda/Manual de GymFit Manager.hnd](ayuda/Manual de GymFit Manager.hnd) |
 
 ## Mi aplicación
 
