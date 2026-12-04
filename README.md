@@ -2,7 +2,7 @@
 
 **Alumno/a:** Laura Rubio Gallardo  
 **Usuario de GitHub:** LauraRubioG  
-**Módulo:** Desarrollo de Interfaces · 2.º DAM
+**Módulo:** Desarrollo de Interfaces · 2º DAM
 
 ## Enlaces de la entrega
 
